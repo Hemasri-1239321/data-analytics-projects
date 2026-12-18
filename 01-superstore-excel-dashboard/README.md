@@ -2,7 +2,7 @@
 
 An interactive sales dashboard built on the Sample Superstore dataset (9,994 orders, US retail).
 
-![Dashboard](dashboard.png)
+![Dashboard](dashboard.jpeg)
 
 ## What's in it
 - **KPI cards:** total sales, profit, orders and profit margin
@@ -25,6 +25,6 @@ An interactive sales dashboard built on the Sample Superstore dataset (9,994 ord
 
 ## Files
 - `Excel_Project_1.xlsx`: the workbook (data, pivot table, dashboard)
-- `dashboard.png`: screenshot of the dashboard
+- `dashboard.jpeg`: screenshot of the dashboard
 
 **Tools:** Google Sheets, exported to Excel. **Data:** Sample Superstore (Kaggle)
